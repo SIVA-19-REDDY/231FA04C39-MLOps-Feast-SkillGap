@@ -791,15 +791,4 @@ The project is ready for GitHub submission after verifying the actual model accu
 
 ---
 
-# GitHub Repository
 
-Repository name:
-
-```
-231FA04C39-MLOps-Feast-SkillGap
-
-```
-
-The completed project should be uploaded to the student's GitHub repository and the repository link should be submitted through the faculty-provided Google Form.
-
-```
